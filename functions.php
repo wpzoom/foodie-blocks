@@ -75,7 +75,7 @@ function foodie_blocks_enqueue_style_sheet() {
 
     wp_enqueue_style( 'foodie-blocks', get_template_directory_uri() . '/style.css', array(), wp_get_theme()->get( 'Version' ) );
 
-    wp_enqueue_script( 'functions', get_template_directory_uri() . '/assets/js/functions.js', array( 'jquery' ), wp_get_theme()->get( 'Version' ), true );
+    wp_enqueue_script( 'functions', get_template_directory_uri() . '/assets/js/functions.js', array(), wp_get_theme()->get( 'Version' ), true );
 
 }
 
@@ -182,9 +182,6 @@ add_action( 'init', 'foodie_blocks_register_block_pattern_categories', 9 );
 
 
 
-/* Add the link to the Customizer */
-add_action('customize_register', function ( $manager ) {  },  10, 1 );
-
 function foodie_get_custom_typography() {
 
 	$font_families = array();
@@ -259,8 +256,8 @@ function foodie_blocks_theme_fonts() {
 		require_once get_theme_file_path( 'inc/wptt-webfont-loader.php' );
         
 		wp_enqueue_style( 'foodie-theme-fonts', wptt_get_webfont_url( $theme_fonts_url ), array(), wp_get_theme()->get( 'Version' ) );
-		
-		add_editor_style( $theme_fonts_url_for_editor );
+
+		add_editor_style( wptt_get_webfont_url( $theme_fonts_url_for_editor ) );
 
     }
 
@@ -272,12 +269,18 @@ add_action( 'enqueue_block_editor_assets', 'foodie_blocks_theme_fonts', 1 );
 /*
  * Gutenberg Editor CSS
  *
- * Load a stylesheet for customizing the Gutenberg editor
- * including support for Google Fonts and @import rules.
+ * Load all theme fonts in the editor (locally hosted, GDPR-compliant)
+ * so font previews work in the typography settings.
  */
 function foodie_blocks_gutenberg_editor_css() {
-  
-  wp_enqueue_style( 'foodie-theme-editor-css', get_stylesheet_directory_uri() . '/assets/admin/css/editor-google-fonts.css', array(), wp_get_theme()->get( 'Version' ) );
+
+  require_once get_theme_file_path( 'inc/wptt-webfont-loader.php' );
+
+  $all_fonts_url = foodie_blocks_get_fonts_url( true );
+
+  if ( $all_fonts_url ) {
+    wp_enqueue_style( 'foodie-theme-editor-css', wptt_get_webfont_url( $all_fonts_url ), array(), wp_get_theme()->get( 'Version' ) );
+  }
 
 }
 add_action( 'enqueue_block_editor_assets', 'foodie_blocks_gutenberg_editor_css' );
@@ -368,7 +371,7 @@ function foodie_blocks_get_fonts_url( $all = false )  {
             'display' => urlencode( 'swap' ),
         );
 
-        return apply_filters( 'inspiro_blocks_get_fonts_url', add_query_arg( $query_args, 'https://fonts.googleapis.com/css' ) );
+        return apply_filters( 'foodie_blocks_get_fonts_url', add_query_arg( $query_args, 'https://fonts.googleapis.com/css' ) );
 
     }
 
@@ -487,7 +490,7 @@ function foodie_blocks_register_required_plugins() {
 
 
 // Add the markup for the search form
-function add_search_form_markup() {
+function foodie_blocks_search_form_markup() {
 
         ?>
             <div id="mpopupBox" class="mpopup">
@@ -498,11 +501,11 @@ function add_search_form_markup() {
                     <div class="modal-body">
 
                         <form role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>" class="wp-block-search__button-outside wp-block-search__icon-button wp-block-search">
-                            <label for="wpz-search" class="wp-block-search__label screen-reader-text">Search</label>
+                            <label for="wpz-search" class="wp-block-search__label screen-reader-text"><?php esc_html_e( 'Search', 'foodie-blocks' ); ?></label>
 
                             <div class="wp-block-search__inside-wrapper ">
 
-                                <input type="search" id="wpz-search" class="wp-block-search__input" name="s" placeholder="<?php _e('Enter your keywords...', 'foodie-blocks') ?>" required=""><button type="submit" class="wp-block-search__button has-icon wp-element-button" aria-label="Search"><svg class="search-icon" viewBox="0 0 24 24" width="24" height="24">
+                                <input type="search" id="wpz-search" class="wp-block-search__input" name="s" placeholder="<?php esc_attr_e( 'Enter your keywords...', 'foodie-blocks' ); ?>" required=""><button type="submit" class="wp-block-search__button has-icon wp-element-button" aria-label="<?php esc_attr_e( 'Search', 'foodie-blocks' ); ?>"><svg class="search-icon" viewBox="0 0 24 24" width="24" height="24">
                                             <path d="M13.5 6C10.5 6 8 8.5 8 11.5c0 1.1.3 2.1.9 3l-3.4 3 1 1.1 3.4-2.9c1 .9 2.2 1.4 3.6 1.4 3 0 5.5-2.5 5.5-5.5C19 8.5 16.5 6 13.5 6zm0 9.5c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z"></path>
                                         </svg></button>
 
@@ -517,4 +520,4 @@ function add_search_form_markup() {
 
 }
 
-add_action('wp_footer', 'add_search_form_markup');
+add_action('wp_footer', 'foodie_blocks_search_form_markup');

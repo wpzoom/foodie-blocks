@@ -36,10 +36,9 @@ if ( ! class_exists( 'Foodie_Blocks_Enqueue_Scripts' ) ) {
 
             wp_enqueue_style( 'foodie-blocks-admin', get_template_directory_uri() . '/assets/admin/css/admin.css', array(), wp_get_theme()->get( 'Version' ) );
 
-            if ( 'appearance_page_page-foodie_blocks' != $hook ) {
+            if ( 'appearance_page_foodie_blocks' === $hook ) {
 
-               wp_enqueue_script("jquery-ui");
-               wp_enqueue_script("jquery-ui-tabs");
+               wp_enqueue_script( 'jquery-ui-tabs' );
 
             }
 		}

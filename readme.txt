@@ -1,9 +1,9 @@
 === Foodie Blocks ===
 Contributors: WPZOOM
-Requires at least: 6.1
-Tested up to: 6.7
-Requires PHP: 7.2
-Stable tag: 1.0.4
+Requires at least: 6.5
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,13 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Foodie Blocks is a block theme designed specifically for the modern food blogger. This theme adopts the new site editor, offering flexibility and customization options to showcase your culinary journey. With its clean and elegant design, it focuses on visual aesthetics and typography to make your recipes and food photos stand out. The theme is fully GDPR-compliant and doesn't use any external Google Fonts. All fonts are locally hosted. The PRO version bundles 6 Color Schemes and 15+ Block Patterns for Food Blogs. DEMO CONTENT & Documentation can be found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://www.wpzoom.com/documentation/foodie-blocks/
 
 == Changelog ==
+
+= 1.0.5 =
+* Fixed: fonts in the block editor were loaded from Google Fonts servers. They are now locally hosted, like on the frontend (GDPR)
+* Fixed: jQuery UI Tabs was loaded on every admin page instead of only the theme dashboard page
+* Improved: removed the jQuery dependency from the frontend script
+* Improved: search modal strings are now translatable
+* Tested with WordPress 6.9
 
 = 1.0.4 =
 * Minor bug fixes
