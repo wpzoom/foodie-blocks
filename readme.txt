@@ -16,9 +16,11 @@ Foodie Blocks is a block theme designed specifically for the modern food blogger
 = 1.0.5 =
 * Fixed: fonts in the block editor were loaded from Google Fonts servers. They are now locally hosted, like on the frontend (GDPR)
 * Fixed: jQuery UI Tabs was loaded on every admin page instead of only the theme dashboard page
+* Fixed: the Header pattern was not assigned to the theme's pattern categories
+* Improved: header layout and mobile navigation (submenus are now collapsed on mobile), synced from Foodie Blocks PRO
+* Improved: search form styling
 * Improved: removed the jQuery dependency from the frontend script
 * Improved: search modal strings are now translatable
-* Tested with WordPress 6.9
 
 = 1.0.4 =
 * Minor bug fixes

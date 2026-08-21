@@ -460,7 +460,6 @@ ul li:where(.wp-block-list) {
 }
 
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container {
-    font-size: var(--wp--preset--font-size--large);
     padding-top: 0 !important;
  }
 
@@ -479,6 +478,9 @@ ul li:where(.wp-block-list) {
 
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item, .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container, .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-page-list {
     gap: 10px;
+    width: 100%;
+    align-items: flex-start;
+    margin-left: 0;
 }
 
 .has-background .wp-block-navigation__responsive-container-open:focus,
@@ -1056,6 +1058,25 @@ span.post-navigation-link__label {
     cursor: pointer;
 }
 
+.wp-block-search__inside-wrapper {
+    display: flex;
+    flex: auto;
+    flex-wrap: nowrap;
+    max-width: 100%;
+}
+
+.wp-block-search__button {
+    margin-left: 10px;
+    word-break: normal;
+}
+
+.wp-block-search__button svg {
+    fill: currentColor;
+    min-height: 24px;
+    min-width: 24px;
+    vertical-align: text-bottom;
+}
+
 /* add animation effects */
 @-webkit-keyframes animatetop {
     from {top:-300px; opacity:0}
@@ -1203,6 +1224,14 @@ span.post-navigation-link__label {
     .wpz-hide-mobile {
         display: none !important;
     }
+
+    .wpz-header .wp-block-navigation {
+        margin-left: auto;
+    }
+
+    .wpz-header ul.wp-block-navigation__container.is-responsive.items-justified-center.wp-block-navigation {
+        margin-left: 0;
+    }
 }
 
 
@@ -1226,4 +1255,36 @@ span.post-navigation-link__label {
 .wpzoom-recipe-card-buttons {
     text-align: left;
     margin-left: 0;
+}
+
+/* Collapse mobile submenus */
+@media screen and (max-width: 599px) {
+
+    li.wp-block-navigation-item.has-child.open-on-hover-click.wp-block-navigation-submenu,
+    li.wp-block-pages-list__item.has-child.wp-block-navigation-item.open-on-hover-click {
+        display: block;
+    }
+
+    .wp-block-navigation-item.open-on-hover-click .wp-block-navigation-submenu__toggle[aria-expanded="false"] ~ ul.wp-block-navigation__submenu-container {
+        display: none;
+    }
+
+    li.wp-block-navigation-item.has-child.open-on-hover-click.wp-block-navigation-submenu > .wp-block-navigation-item__content,
+    li.wp-block-pages-list__item.has-child.wp-block-navigation-item.open-on-hover-click > .wp-block-navigation-item__content {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    a.wp-block-pages-list__item__link.wp-block-navigation-item__content {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-icon {
+        display: inline-block;
+        vertical-align: middle;
+    }
+    .wp-block-navigation .wp-block-navigation__submenu-icon {
+        align-self: unset;
+    }
 }
