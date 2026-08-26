@@ -28,7 +28,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Trending recipes</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Trending recipes', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -66,16 +66,16 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"align":"left","style":{"typography":{"fontSize":"24px"}}} -->
-<p class="has-text-align-left" style="font-size:24px">Hi! I'm Margaret!</p>
+<p class="has-text-align-left" style="font-size:24px"><?php echo esc_html__( 'Hi! I’m Margaret!', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"textAlign":"left","level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"},"spacing":{"margin":{"top":"0px","right":"0px","bottom":"0px","left":"0px"}}},"fontSize":"max-36","fontFamily":"cormorant-garamond"} -->
-<h3 class="wp-block-heading has-text-align-left has-cormorant-garamond-font-family has-max-36-font-size" style="margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;font-style:normal;font-weight:700">I bring <em style="color:var(--wp--preset--color--primary)">flavour</em> to your <em style="color:var(--wp--preset--color--primary)">kitchen</em> with <em style="color:var(--wp--preset--color--primary)">easy</em> and <em style="color:var(--wp--preset--color--primary)">tasty recipes</em>!</h3>
+<h3 class="wp-block-heading has-text-align-left has-cormorant-garamond-font-family has-max-36-font-size" style="margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;font-style:normal;font-weight:700"><?php /* translators: %1$s: opening <em> tag, %2$s: closing </em> tag. */ printf( esc_html__( 'I bring %1$sflavour%2$s to your %1$skitchen%2$s with %1$seasy%2$s and %1$stasty recipes%2$s!', 'foodie-blocks' ), '<em style="color:var(--wp--preset--color--primary)">', '</em>' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Meet Margaret →</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html__( 'Meet Margaret', 'foodie-blocks' ); ?> →</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -94,7 +94,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Latest recipes</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Latest recipes', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -130,22 +130,22 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Quick search</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Quick search', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"align":"left","textColor":"tertiary"} -->
-<p class="has-text-align-left has-tertiary-color has-text-color">This is a dummy copy. You’re not really supposed to read this dummy copy.</p>
+<p class="has-text-align-left has-tertiary-color has-text-color"><?php echo esc_html__( 'This is a dummy copy. You’re not really supposed to read this dummy copy.', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search {"label":"","showLabel":false,"placeholder":"Search for anything","width":500,"buttonText":"Search","buttonUseIcon":true} /-->
+<!-- wp:search {"label":"","showLabel":false,"placeholder":"<?php echo esc_attr__( 'Search for anything', 'foodie-blocks' ); ?>","width":500,"buttonText":"<?php echo esc_attr__( 'Search', 'foodie-blocks' ); ?>","buttonUseIcon":true} /-->
 
 <!-- wp:spacer {"height":"40px"} -->
 <div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-<p style="font-style:normal;font-weight:500"><a href="#">View all recipe index   →</a></p>
+<p style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'View all recipe index', 'foodie-blocks' ); ?>   →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -156,7 +156,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Pizza</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Pizza', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -166,7 +166,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Ramen</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Ramen', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -176,7 +176,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Fish</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Fish', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -185,7 +185,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-<p style="font-style:normal;font-weight:500"><a href="#">View all categories   →</a></p>
+<p style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'View all categories', 'foodie-blocks' ); ?>   →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -196,7 +196,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Breakfast</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Breakfast', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -206,7 +206,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Burger</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Burger', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -216,7 +216,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#">Cocktail</a></p>
+<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'Cocktail', 'foodie-blocks' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -238,16 +238,16 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Mains</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Mains', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}}} -->
-<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#">View all dinner recipes   →</a></p>
+<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'View all dinner recipes', 'foodie-blocks' ); ?>   →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -286,7 +286,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Browse categories</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Browse categories', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -296,7 +296,7 @@
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"align":"left","style":{"typography":{"fontSize":"24px","fontStyle":"normal","fontWeight":"500"}}} -->
-<p class="has-text-align-left" style="font-size:24px;font-style:normal;font-weight:500">Main ingredient</p>
+<p class="has-text-align-left" style="font-size:24px;font-style:normal;font-weight:500"><?php echo esc_html__( 'Main ingredient', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:separator {"backgroundColor":"tertiary","className":"is-style-default"} -->
@@ -312,7 +312,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Desserts</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Desserts', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -324,7 +324,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Desserts</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Desserts', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -336,7 +336,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Desserts</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Desserts', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -348,7 +348,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Desserts</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Desserts', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
@@ -360,7 +360,7 @@
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"align":"left","style":{"typography":{"fontSize":"24px","fontStyle":"normal","fontWeight":"500"}}} -->
-<p class="has-text-align-left" style="font-size:24px;font-style:normal;font-weight:500">Meals and courses</p>
+<p class="has-text-align-left" style="font-size:24px;font-style:normal;font-weight:500"><?php echo esc_html__( 'Meals and courses', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:separator {"backgroundColor":"tertiary","className":"is-style-default"} -->
@@ -376,7 +376,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Baking</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Baking', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -388,7 +388,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Baking</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Baking', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -400,7 +400,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Baking</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Baking', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -412,7 +412,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","className":"eplus-wrapper"} -->
-<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#">Baking</a></strong></h4>
+<h4 class="wp-block-heading has-text-align-left eplus-wrapper has-white-color has-text-color has-link-color"><strong><a href="#"><?php echo esc_html__( 'Baking', 'foodie-blocks' ); ?></a></strong></h4>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
@@ -424,12 +424,12 @@
 <div class="wp-block-group alignfull has-background-background-color has-background" id="book" style="margin-top:0px;margin-bottom:0px;padding-top:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--medium)"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","fontSize":"max-48"} -->
-<h2 class="wp-block-heading has-text-align-left has-max-48-font-size">Get your hands on the <em style="color:var(--wp--preset--color--primary)">delicious</em> and <em style="color:var(--wp--preset--color--primary)">easy-to-follow</em> recipes in my <em style="color:var(--wp--preset--color--primary)">new cookbook</em>!</h2>
+<h2 class="wp-block-heading has-text-align-left has-max-48-font-size"><?php /* translators: %1$s: opening <em> tag, %2$s: closing </em> tag. */ printf( esc_html__( 'Get your hands on the %1$sdelicious%2$s and %1$seasy-to-follow%2$s recipes in my %1$snew cookbook%2$s!', 'foodie-blocks' ), '<em style="color:var(--wp--preset--color--primary)">', '</em>' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">Don't miss out on this amazing opportunity to get the book at a discounted price!</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'Don’t miss out on this amazing opportunity to get the book at a discounted price!', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:outermost/icon-block {"iconName":"","itemsJustification":"left","width":"110px"} -->
@@ -439,7 +439,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Get a copy now</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html__( 'Get a copy now', 'foodie-blocks' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
@@ -451,7 +451,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">My latest book</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'My latest book', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -480,16 +480,16 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Special occasion</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Special occasion', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}}} -->
-<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#">View all dinner recipes   →</a></p>
+<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'View all dinner recipes', 'foodie-blocks' ); ?>   →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -538,19 +538,19 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":5,"style":{"typography":{"fontSize":"32px"}},"textColor":"white"} -->
-<h5 class="wp-block-heading has-text-align-left has-white-color has-text-color" style="font-size:32px">Join my newsletter</h5>
+<h5 class="wp-block-heading has-text-align-left has-white-color has-text-color" style="font-size:32px"><?php echo esc_html__( 'Join my newsletter', 'foodie-blocks' ); ?></h5>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"align":"left","textColor":"white"} -->
-<p class="has-text-align-left has-white-color has-text-color">Get exclusive access to recipes and cooking tips!</p>
+<p class="has-text-align-left has-white-color has-text-color"><?php echo esc_html__( 'Get exclusive access to recipes and cooking tips!', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <form action="/action_page.php">
-    <input type="text" placeholder="Name" name="name" required><br />
-    <input type="text" placeholder="Email address" name="mail" required><br />
-    <input type="submit" value="Subscribe" class="wpz-alt-button"><br />
+    <input type="text" placeholder="<?php echo esc_attr__( 'Name', 'foodie-blocks' ); ?>" name="name" required><br />
+    <input type="text" placeholder="<?php echo esc_attr__( 'Email address', 'foodie-blocks' ); ?>" name="mail" required><br />
+    <input type="submit" value="<?php echo esc_attr__( 'Subscribe', 'foodie-blocks' ); ?>" class="wpz-alt-button"><br />
 </form>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>

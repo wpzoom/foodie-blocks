@@ -20,15 +20,15 @@
 <!-- /wp:cover -->
 
 <!-- wp:heading {"textAlign":"left","level":3} -->
-<h3 class="wp-block-heading has-text-align-left">Hi! I’m Margaret!</h3>
+<h3 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Hi! I’m Margaret!', 'foodie-blocks' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"left"} -->
-<p class="has-text-align-left">A passionate home cook and food lover who loves nothing more than sharing my favourite recipes with the world.</p>
+<p class="has-text-align-left"><?php echo esc_html__( 'A passionate home cook and food lover who loves nothing more than sharing my favourite recipes with the world.', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}}} -->
-<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#">More about me   →</a></p>
+<p class="has-link-color" style="font-style:normal;font-weight:500"><a href="#"><?php echo esc_html__( 'More about me', 'foodie-blocks' ); ?>   →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -43,7 +43,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":4} -->
-<h4 class="wp-block-heading has-text-align-left">Latest Recipes</h4>
+<h4 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Latest Recipes', 'foodie-blocks' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -61,11 +61,11 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":4} -->
-<h4 class="wp-block-heading has-text-align-left">Search</h4>
+<h4 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Search', 'foodie-blocks' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:search {"label":"Search","showLabel":false,"buttonText":"Search","buttonUseIcon":true} /--></div>
+<!-- wp:search {"label":"<?php echo esc_attr__( 'Search', 'foodie-blocks' ); ?>","showLabel":false,"buttonText":"<?php echo esc_attr__( 'Search', 'foodie-blocks' ); ?>","buttonUseIcon":true} /--></div>
 <!-- /wp:group -->
 
 <!-- wp:spacer {"height":"60px"} -->
@@ -79,7 +79,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":4} -->
-<h4 class="wp-block-heading has-text-align-left">Category</h4>
+<h4 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Category', 'foodie-blocks' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -101,19 +101,19 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"left","level":4} -->
-<h4 class="wp-block-heading has-text-align-left">Subscribe</h4>
+<h4 class="wp-block-heading has-text-align-left"><?php echo esc_html__( 'Subscribe', 'foodie-blocks' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"align":"left"} -->
-<p class="has-text-align-left">Get exclusive access to recipes and cooking tips!</p>
+<p class="has-text-align-left"><?php echo esc_html__( 'Get exclusive access to recipes and cooking tips!', 'foodie-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <form action="/action_page.php">
-    <input type="text" placeholder="Name" name="name" required><br />
-    <input type="text" placeholder="Email address" name="mail" required><br />
-    <input type="submit" value="Subscribe"><br />
+    <input type="text" placeholder="<?php echo esc_attr__( 'Name', 'foodie-blocks' ); ?>" name="name" required><br />
+    <input type="text" placeholder="<?php echo esc_attr__( 'Email address', 'foodie-blocks' ); ?>" name="mail" required><br />
+    <input type="submit" value="<?php echo esc_attr__( 'Subscribe', 'foodie-blocks' ); ?>"><br />
 </form>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
