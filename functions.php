@@ -81,6 +81,41 @@ function foodie_blocks_enqueue_style_sheet() {
 
 
 /**
+ * Give the header search trigger an accessible name in the server-rendered markup.
+ *
+ * Headers saved in the Site Editor keep the original Icon Block markup (an icon-only
+ * link without aria-label), and Lighthouse's accessibility-tree audit inspects the
+ * initial HTML, so the runtime fallback in the theme script is not enough on its own.
+ *
+ * @param string $block_content Rendered block HTML.
+ * @return string
+ */
+function foodie_blocks_search_trigger_accessible_name( $block_content ) {
+	if ( empty( $block_content ) || false === strpos( $block_content, 'wpz-search-popup' ) || ! class_exists( 'WP_HTML_Tag_Processor' ) ) {
+		return $block_content;
+	}
+
+	$processor = new WP_HTML_Tag_Processor( $block_content );
+
+	if ( $processor->next_tag( 'a' ) ) {
+		if ( null === $processor->get_attribute( 'aria-label' ) ) {
+			$processor->set_attribute( 'aria-label', __( 'Search', 'foodie-blocks' ) );
+		}
+		if ( null === $processor->get_attribute( 'role' ) ) {
+			$processor->set_attribute( 'role', 'button' );
+		}
+		if ( $processor->next_tag( 'svg' ) ) {
+			$processor->set_attribute( 'aria-hidden', 'true' );
+			$processor->set_attribute( 'focusable', 'false' );
+		}
+	}
+
+	return $processor->get_updated_html();
+}
+add_filter( 'render_block_outermost/icon-block', 'foodie_blocks_search_trigger_accessible_name' );
+
+
+/**
  * Register block styles.
  *
  * @since 1.0.0
