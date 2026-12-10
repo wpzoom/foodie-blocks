@@ -13,6 +13,9 @@ Foodie Blocks is a block theme designed specifically for the modern food blogger
 
 == Changelog ==
 
+= Unreleased =
+* New: "Edit with AI" on the theme dashboard, and WPZOOM AI Connect first in the recommended plugins
+
 = 1.0.6 =
 * Mobile menu: submenus collapse again in the overlay menu (WordPress 7.1 started forcing every submenu open); tap the arrow next to a parent item to expand it. The branch containing the current page opens automatically
 * Mobile menu: added bottom spacing so the last menu item stays reachable above sticky footer bars, hid the desktop dropdown arrow inside the overlay, fixed hover/current links being invisible on custom overlay colors, and tightened submenu spacing
