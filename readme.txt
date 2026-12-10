@@ -3,7 +3,7 @@ Contributors: WPZOOM
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,11 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Foodie Blocks is a block theme designed specifically for the modern food blogger. This theme adopts the new site editor, offering flexibility and customization options to showcase your culinary journey. With its clean and elegant design, it focuses on visual aesthetics and typography to make your recipes and food photos stand out. The theme is fully GDPR-compliant and doesn't use any external Google Fonts. All fonts are locally hosted. The PRO version bundles 6 Color Schemes and 15+ Block Patterns for Food Blogs. DEMO CONTENT & Documentation can be found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://www.wpzoom.com/documentation/foodie-blocks/
 
 == Changelog ==
+
+= 1.0.7 =
+* New: "Edit your site with AI" card on the theme dashboard, with WPZOOM AI Connect first in the recommended plugins
+* Improved: the newsletter sign-up box no longer loads scripts from MailerLite
+* Improvements for WordPress 7.2
 
 = 1.0.6 =
 * Mobile menu: submenus collapse again in the overlay menu (WordPress 7.1 started forcing every submenu open); tap the arrow next to a parent item to expand it. The branch containing the current page opens automatically

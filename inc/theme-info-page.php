@@ -93,6 +93,43 @@ function foodie_blocks_display_theme_page() {
 
                                     <div class="theme-info-wrap">
 
+                                        <?php
+                                        // WPZOOM AI Connect: the shared AI card (mark, prompts as chat messages, one-click install or "Open AI Connect").
+                                        // Only where it can run (WordPress 6.9+, the Abilities API).
+                                        if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) {
+                                            echo '<style>.theme-info-wrap > .wpzoom-aic-card{max-width:none;margin:0 0 32px}</style>';
+                                            WPZOOM_AI_Connect_Installer::card(
+                                                array(
+                                                    'source'  => 'foodie-blocks-theme-dashboard',
+                                                    'title'   => __( 'Edit your site with AI', 'foodie-blocks' ),
+                                                    'text'    => __( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything.', 'foodie-blocks' ),
+                                                    'prompts' => array(
+                                                        __( 'Switch my site to a darker color palette.', 'foodie-blocks' ),
+                                                        __( 'Fill the homepage patterns with copy for my bakery.', 'foodie-blocks' ),
+                                                        __( 'Add a team section to my About page.', 'foodie-blocks' ),
+                                                    ),
+                                                    'labels'  => array(
+                                                        'install'           => __( 'Install AI Connect', 'foodie-blocks' ),
+                                                        'activate'          => __( 'Activate AI Connect', 'foodie-blocks' ),
+                                                        'open'              => __( 'Open AI Connect', 'foodie-blocks' ),
+                                                        'installing'        => __( 'Installing AI Connect…', 'foodie-blocks' ),
+                                                        'activating'        => __( 'Activating…', 'foodie-blocks' ),
+                                                        'done'              => __( 'Done. Opening AI Connect…', 'foodie-blocks' ),
+                                                        'failed'            => __( 'That did not work:', 'foodie-blocks' ),
+                                                        'fallback'          => __( 'Install it from WordPress instead', 'foodie-blocks' ),
+                                                        'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'foodie-blocks' ),
+                                                        'error_install'     => __( 'You are not allowed to install plugins on this site.', 'foodie-blocks' ),
+                                                        'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'foodie-blocks' ),
+                                                        'error_files'       => __( 'WordPress could not write the plugin files here.', 'foodie-blocks' ),
+                                                        'works_with'        => __( 'Works with', 'foodie-blocks' ),
+                                                        'learn_more'        => __( 'Learn more about AI Connect', 'foodie-blocks' ),
+                                                        'unsupported'       => __( 'AI features need WordPress 6.9 or newer.', 'foodie-blocks' ),
+                                                    ),
+                                                )
+                                            );
+                                        }
+                                        ?>
+
                                         <h3 class="wpz-onboard_content-main-title"><?php esc_html_e( 'Customize & Configure', 'foodie-blocks' ); ?></h3>
 
                                             <div class="wpz-grid-wrap">
